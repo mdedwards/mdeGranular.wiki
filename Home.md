@@ -214,7 +214,7 @@ is added to the list of transpositions sent to the left inlet (see above), or
 simply transposes all the grains if no transposition list is given.  
 **[TranspositionOffsetST]**
 
-2.  Grain length in milliseconds (default 50).
+2.  Grain length in milliseconds (default 50).  
 **[GrainLengthMS]**
 
 3.  Grain length deviation (as a percentage) of the grain length (plus or minus,
