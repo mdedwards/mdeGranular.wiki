@@ -211,21 +211,40 @@ are in square brackets and are case sensitive.
 
 1.  Transposition offset in semitones (default none): This may be fractional; it
 is added to the list of transpositions sent to the left inlet (see above), or
-simply transposes all the grains if no transposition list is given.
+simply transposes all the grains if no transposition list is given.  
+
 **[TranspositionOffsetST]**
 
-2.  Grain length in milliseconds (default 50).  
-    **[GrainLengthMS]**
-3.  Grain length deviation (as a percentage) of the grain length (plus or minus, default 10%); i.e. if anything other than 0, the grain length is randomised by an amount between plus or minus the deviation percentage.  
-    **[GrainLengthDeviation]**
-4.  The minimum start point in the input buffer (fixed or live) in milliseconds (default 0). The actual start point is a function of the grain length, and the start and end points (see below) and is randomly chosen to fit anywhere within these points.  
-    **[SamplesStartMS]**
-5.  The maximum end point in the buffer in millisecs (the default is the end of the buffer). N.B if end < start then the buffer will be granulated backwards. If the difference between these two is too small for the ramp up and ramp down to be accomplished, no grains will be output.  
-    **[SamplesEndMS]**
-6.  The "density" of the grains (as a percentage). 100% means a grain will start immediately every time the previous one ends, 50% means one in two grains (determined randomly) will produce no output. (Default 100%).  
-    **[ Density]**
-7.  Grain amplitude (>=0 and <= 100, default 0.5). This is a straight amplitude scaler for each grain, i.e. no account is taken of how many voices there are. N.B. when using MIDI faders, the 7-bit step between values is often large enough to create a slight but audible click in output. This is corrected in mdeGranular~ by interpolating from the last to the new amplitude. The side-effect is that new amplitudes will not be accepted for an "audio tick's worth" of samples.  
-    **[GrainAmp]**
+2.  Grain length in milliseconds (default 50).
+**[GrainLengthMS]**
+
+3.  Grain length deviation (as a percentage) of the grain length (plus or minus,
+default 10%); i.e. if anything other than 0, the grain length is randomised by
+an amount between plus or minus the deviation percentage.  
+**[GrainLengthDeviation]**
+
+4.  The minimum start point in the input buffer (fixed or live) in milliseconds
+(default 0). The actual start point is a function of the grain length, and the
+start and end points (see below) and is randomly chosen to fit anywhere within
+these points.
+**[SamplesStartMS]**
+
+5.  The maximum end point in the buffer in millisecs (the default is the end of
+the buffer). N.B if end < start then the buffer will be granulated backwards. If
+the difference between these two is too small for the ramp up and ramp down to
+be accomplished, no grains will be output.  **[SamplesEndMS]**
+
+6.  The "density" of the grains (as a percentage). 100% means a grain will start
+immediately every time the previous one ends, 50% means one in two grains
+(determined randomly) will produce no output. (Default 100%).  **[ Density]**
+
+7.  Grain amplitude (>=0 and <= 100, default 0.5). This is a straight amplitude
+scaler for each grain, i.e. no account is taken of how many voices there
+are. N.B. when using MIDI faders, the 7-bit step between values is often large
+enough to create a slight but audible click in output. This is corrected in
+mdeGranular~ by interpolating from the last to the new amplitude. The
+side-effect is that new amplitudes will not be accepted for an "audio tick's
+worth" of samples.  **[GrainAmp]**
 
 
 
