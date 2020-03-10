@@ -236,7 +236,7 @@ be accomplished, no grains will be output.
 
 6.  The "density" of the grains (as a percentage). 100% means a grain will start
 immediately every time the previous one ends, 50% means one in two grains
-(determined randomly) will produce no output. (Default 100%).
+(determined randomly) will produce no output. (Default 100%).  
 **[ Density]**
 
 7.  Grain amplitude (>=0 and <= 100, default 0.5). This is a straight amplitude
