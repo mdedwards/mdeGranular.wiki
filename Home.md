@@ -3,11 +3,12 @@
 _A [Max/MSP](https://cycling74.com/products/max-features) external object for
 multi-channel, multi-voice, multi-transposition granular synthesis_
 
-[Michael Edwards](http://www.michael-edwards.org/)
+[Michael Edwards](http://www.michael-edwards.org/)  
 [www.michael-edwards.org](http://www.michael-edwards.org/)
 
-[object arguments](#arguments) [left inlet](#leftinlet) [other
-inlets](#otherinlets)
+[object arguments](#arguments)  
+[left inlet](#leftinlet)  
+[other inlets](#otherinlets)
 
 ## overview
 
